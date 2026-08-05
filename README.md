@@ -99,7 +99,7 @@ retail-sales-analysis/
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/retail-sales-analysis.git
+git clone https://github.com/Abhi-25-MA/retail-sales-analysis.git
 cd retail-sales-analysis
 
 # Install dependencies
